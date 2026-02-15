@@ -1,0 +1,14 @@
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\bin\Debug\net10.0\OOP-Movie Ticket Booking System.exe
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\bin\Debug\net10.0\OOP-Movie Ticket Booking System.deps.json
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\bin\Debug\net10.0\OOP-Movie Ticket Booking System.runtimeconfig.json
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\bin\Debug\net10.0\OOP-Movie Ticket Booking System.dll
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\bin\Debug\net10.0\OOP-Movie Ticket Booking System.pdb
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\OOP-Movie Ticket Booking System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\OOP-Movie Ticket Booking System.AssemblyInfoInputs.cache
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\OOP-Movie Ticket Booking System.AssemblyInfo.cs
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\OOP-Movie Ticket Booking System.csproj.CoreCompileInputs.cache
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\OOP-Movie Ticket Booking System.dll
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\refint\OOP-Movie Ticket Booking System.dll
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\OOP-Movie Ticket Booking System.pdb
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\OOP-Movie Ticket Booking System.genruntimeconfig.cache
+C:\Users\RAMEZ\Desktop\SessionsDraft\OOP\OOP Assignments\OOP1\OOP-Movie Ticket Booking System\obj\Debug\net10.0\ref\OOP-Movie Ticket Booking System.dll
